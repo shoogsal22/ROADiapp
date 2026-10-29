@@ -1,0 +1,301 @@
+[
+  {
+    "id": "Anti-lock brake system ABS",
+    "title": "ABS",
+    "severity": "caution",
+    "summary": "The anti-lock braking system may not be working.",
+    "what_to_do": "Your normal brakes still work, but the wheels can lock under hard braking. Drive carefully, leave extra stopping distance, and have it checked soon.",
+    "meaning": "ABS stops the wheels from locking when you brake hard. This light means the car detected a fault and the system is switched off.",
+    "causes": [
+      "Faulty wheel speed sensor",
+      "Blown ABS fuse",
+      "Low brake fluid",
+      "Faulty ABS module"
+    ],
+    "guidance": "If the light stays on, book an inspection. If the brake warning light is on as well, stop safely and do not keep driving."
+  },
+  {
+    "id": "Brake System Issue",
+    "title": "Brake System",
+    "severity": "critical",
+    "summary": "There may be a problem with the brake system.",
+    "what_to_do": "Check that the parking brake is fully released. If the light stays on, stop safely and do not keep driving.",
+    "meaning": "The car detected a released-parking-brake problem, low brake fluid, or a fault in the braking system.",
+    "causes": [
+      "Parking brake still engaged",
+      "Low brake fluid",
+      "Worn brake pads",
+      "Brake fluid leak"
+    ],
+    "guidance": "Release the parking brake first. If the light stays on, pull over safely and call roadside assistance. Brakes may be weaker than normal."
+  },
+  {
+    "id": "Central Warning lamp",
+    "title": "General Warning",
+    "severity": "caution",
+    "summary": "The car is reporting a general fault.",
+    "what_to_do": "Check the message on the instrument display to see what the car is reporting, and have it checked soon.",
+    "meaning": "A general-purpose light the car uses to say one of its systems needs attention. The exact meaning depends on the message shown.",
+    "causes": [
+      "Low fluid level",
+      "Sensor fault",
+      "Service due",
+      "Other system fault"
+    ],
+    "guidance": "Read the dashboard message or the owner's manual. If it is unclear, have the car scanned at a workshop."
+  },
+  {
+    "id": "Charging System Issue",
+    "title": "Battery / Charging",
+    "severity": "critical",
+    "summary": "The battery is not being charged properly.",
+    "what_to_do": "Switch off non-essential electrics (A/C, heated seats, audio) and get to a workshop or safe place soon. The car may stop when the battery runs flat.",
+    "meaning": "The charging system, usually the alternator, is not keeping the battery charged.",
+    "causes": [
+      "Failing alternator",
+      "Loose or broken drive belt",
+      "Corroded battery terminals",
+      "Worn-out battery"
+    ],
+    "guidance": "Avoid switching the engine off until you reach safety, because it may not restart. Have the charging system checked as soon as possible."
+  },
+  {
+    "id": "Check Engine",
+    "title": "Check Engine",
+    "severity": "caution",
+    "summary": "There may be an issue with the engine or emissions system.",
+    "what_to_do": "If the light is steady, drive carefully and arrange an inspection. If flashing, stop safely and seek assistance.",
+    "meaning": "The engine control unit detected a fault in the engine, fuel, ignition or emissions system.",
+    "causes": [
+      "Loose fuel cap",
+      "Faulty oxygen sensor",
+      "Worn spark plugs",
+      "Catalytic converter problem"
+    ],
+    "guidance": "Tighten the fuel cap and see if the light clears after a few drives. If it stays on, have the car scanned with an OBD reader. A flashing light means a serious misfire, so stop driving."
+  },
+  {
+    "id": "Door open",
+    "title": "Door Open",
+    "severity": "caution",
+    "summary": "A door, the boot or the bonnet is not fully closed.",
+    "what_to_do": "Stop safely and close it properly before driving on.",
+    "meaning": "A sensor reports that at least one door, the boot or the bonnet is open or not latched.",
+    "causes": [
+      "Door not shut properly",
+      "Boot or bonnet not latched",
+      "Faulty door sensor"
+    ],
+    "guidance": "Check all doors, the boot and the bonnet. If the light stays on when everything is closed, have the door sensor checked."
+  },
+  {
+    "id": "Electronic Power Steering Warning",
+    "title": "EPS",
+    "severity": "caution",
+    "summary": "The power steering system has a fault.",
+    "what_to_do": "Steering may feel heavy. Slow down, hold the wheel firmly, and have it checked soon.",
+    "meaning": "Electric power steering helps you turn the wheel. This light means the assistance may be reduced or lost.",
+    "causes": [
+      "Low battery voltage",
+      "Faulty steering sensor",
+      "Steering motor or module fault",
+      "Blown fuse"
+    ],
+    "guidance": "Pull over and restart the car, as the light sometimes clears. If it stays on, avoid long trips and see a workshop."
+  },
+  {
+    "id": "Electronic Stability Problem",
+    "title": "ESC",
+    "severity": "caution",
+    "summary": "The stability control system is off or has a fault.",
+    "what_to_do": "If the light flashes, the system is working to keep traction, so ease off the throttle and drive gently. If it stays on, drive carefully and have it checked.",
+    "meaning": "ESC helps prevent skidding by braking individual wheels. Flashing means it is active; steady means it is off or faulty.",
+    "causes": [
+      "System switched off with the ESC button",
+      "Wheel speed sensor fault",
+      "Steering angle sensor fault",
+      "Related ABS fault"
+    ],
+    "guidance": "Check whether you switched it off with the ESC button. If it is steady and not switched off, book an inspection."
+  },
+  {
+    "id": "Engine Overheating Warning",
+    "title": "Engine Temperature",
+    "severity": "critical",
+    "summary": "The engine is overheating.",
+    "what_to_do": "Stop safely as soon as possible and switch off the engine. Do not open the radiator cap while it is hot.",
+    "meaning": "The coolant temperature is too high, which can seriously damage the engine.",
+    "causes": [
+      "Low coolant",
+      "Coolant leak",
+      "Faulty thermostat or water pump",
+      "Broken cooling fan"
+    ],
+    "guidance": "Let the engine cool for at least 30 minutes before checking the coolant. Do not keep driving; call for assistance."
+  },
+  {
+    "id": "FrontFogLight",
+    "title": "Front Fog Lights",
+    "severity": "info",
+    "summary": "The front fog lights are on.",
+    "what_to_do": "Use them only in fog or heavy rain, and switch them off when visibility improves.",
+    "meaning": "Front fog lights give a wide, low beam that helps you see in poor visibility.",
+    "causes": [
+      "Switched on manually"
+    ],
+    "guidance": "Switch them off with the fog light button when you no longer need them, so you do not dazzle other drivers."
+  },
+  {
+    "id": "Lane Departure",
+    "title": "Lane Departure",
+    "severity": "caution",
+    "summary": "The car detected you drifting out of your lane.",
+    "what_to_do": "Check your lane position and steer back gently. Stay focused on the road.",
+    "meaning": "The lane departure system uses a camera to watch lane markings and warns you if you cross them without signalling.",
+    "causes": [
+      "Drifting without using the indicator",
+      "Faded lane markings",
+      "Dirty windscreen or camera",
+      "System fault"
+    ],
+    "guidance": "If the light stays on with no lane drifting, clean the windscreen around the camera and check the system settings."
+  },
+  {
+    "id": "Low Engine Oil Warning",
+    "title": "Oil Level / Pressure",
+    "severity": "critical",
+    "summary": "Engine oil pressure or level is too low.",
+    "what_to_do": "Stop safely as soon as you can and switch off the engine. Driving on can seriously damage it.",
+    "meaning": "The engine is not getting enough oil to lubricate its moving parts.",
+    "causes": [
+      "Low oil level",
+      "Oil leak",
+      "Failed oil pump",
+      "Faulty oil pressure sensor"
+    ],
+    "guidance": "Wait a few minutes, then check the dipstick and top up if low. If the light stays on after topping up, do not drive and call for assistance."
+  },
+  {
+    "id": "Low Fuel",
+    "title": "Low Fuel",
+    "severity": "caution",
+    "summary": "The fuel level is low.",
+    "what_to_do": "Refuel soon. Do not wait until the tank is empty.",
+    "meaning": "The tank has reached its reserve level, so the remaining range is limited.",
+    "causes": [
+      "Fuel level reached reserve"
+    ],
+    "guidance": "Head to the nearest fuel station. Running the tank dry can damage the fuel pump."
+  },
+  {
+    "id": "Low Tire Pressure Warning",
+    "title": "Tire Pressure",
+    "severity": "caution",
+    "summary": "One or more tires may be under-inflated.",
+    "what_to_do": "Slow down and check the tire pressure as soon as it is safe. Inflate to the pressure shown on the label in the door frame.",
+    "meaning": "The tire pressure monitoring system detected low pressure, which affects grip, braking and fuel use and can lead to a blowout.",
+    "causes": [
+      "Natural air loss",
+      "Puncture or nail",
+      "Sudden drop in temperature",
+      "Faulty pressure sensor"
+    ],
+    "guidance": "Check all four tires with a gauge and inflate them. If the light returns soon, get the tire checked for a puncture. A flashing light usually means a sensor fault."
+  },
+  {
+    "id": "Low beam",
+    "title": "Low Beam",
+    "severity": "info",
+    "summary": "Your low beam headlights are on.",
+    "what_to_do": "Nothing to do. Switch them off at the end of the drive if they do not turn off automatically.",
+    "meaning": "Low beam headlights light the road without dazzling oncoming drivers.",
+    "causes": [
+      "Switched on manually or automatically"
+    ],
+    "guidance": "Use them in the dark, in rain, or in poor visibility."
+  },
+  {
+    "id": "Master Warning",
+    "title": "Master Warning",
+    "severity": "caution",
+    "summary": "The car has detected a fault or has a message for you.",
+    "what_to_do": "Read the message on the dashboard display and follow it.",
+    "meaning": "A general alert that appears together with another warning light or a message on the display.",
+    "causes": [
+      "Low fluid level",
+      "Door or boot not closed",
+      "Service reminder",
+      "System fault"
+    ],
+    "guidance": "Check the instrument display message or the owner's manual for the exact reason."
+  },
+  {
+    "id": "SRS-Airbag",
+    "title": "Airbag (SRS)",
+    "severity": "critical",
+    "summary": "The airbag system has a fault.",
+    "what_to_do": "The airbags may not deploy in a crash. Have the system checked as soon as possible.",
+    "meaning": "SRS stands for Supplemental Restraint System: the airbags and seat belt pretensioners. The light means the car detected a fault in it.",
+    "causes": [
+      "Faulty airbag sensor",
+      "Seat occupant sensor fault",
+      "Damaged clock spring",
+      "Low battery voltage"
+    ],
+    "guidance": "Do not ignore this light. Book an urgent inspection at a workshop."
+  },
+  {
+    "id": "Seat Belt",
+    "title": "Seat Belt",
+    "severity": "caution",
+    "summary": "A seat belt is not fastened.",
+    "what_to_do": "Fasten your seat belt before driving, and make sure all passengers are buckled up too.",
+    "meaning": "The car detected that a seat is occupied and its belt is not buckled.",
+    "causes": [
+      "Driver or passenger not belted",
+      "Heavy item on a seat",
+      "Faulty belt sensor"
+    ],
+    "guidance": "Buckle up. If the light is on while all belts are fastened, check for objects on the seats or have the sensor checked."
+  },
+  {
+    "id": "Security",
+    "title": "Security / Immobilizer",
+    "severity": "caution",
+    "summary": "The anti-theft system is active or has a problem.",
+    "what_to_do": "A slow blink while the car is parked is normal. If the light is steady or the car will not start, try the spare key.",
+    "meaning": "The immobilizer stops the engine from starting without the correct key.",
+    "causes": [
+      "Key not recognised",
+      "Low key battery",
+      "Immobilizer fault"
+    ],
+    "guidance": "Try the spare key and replace the key battery. If the problem continues, see the dealer."
+  },
+  {
+    "id": "SideLamp",
+    "title": "Side Lights",
+    "severity": "info",
+    "summary": "Your side (parking) lights are on.",
+    "what_to_do": "Nothing to do. Switch them off when not needed so they do not drain the battery.",
+    "meaning": "Side lights make the car visible to others but do not light the road.",
+    "causes": [
+      "Switched on manually or automatically"
+    ],
+    "guidance": "Use the low beam at night instead of side lights alone."
+  },
+  {
+    "id": "Washer Fluid",
+    "title": "Washer Fluid",
+    "severity": "caution",
+    "summary": "The washer fluid is low.",
+    "what_to_do": "Top up the washer fluid soon.",
+    "meaning": "The windscreen washer reservoir is almost empty.",
+    "causes": [
+      "Low fluid",
+      "Leak",
+      "Faulty level sensor"
+    ],
+    "guidance": "Fill the reservoir with washer fluid. In freezing weather use fluid with antifreeze, not plain water."
+  }
+]
