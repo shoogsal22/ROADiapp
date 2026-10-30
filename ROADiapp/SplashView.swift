@@ -7,22 +7,31 @@ struct SplashView: View {
     @State private var showLibrary = false
 
     var body: some View {
-        ZStack {
-            Color(
-                red: 242.0 / 255.0,
-                green: 242.0 / 255.0,
-                blue: 242.0 / 255.0
-            )
-            .ignoresSafeArea()
 
-            if showLibrary {
-                ROADiWarningLibraryView()
-            } else {
-                ROADiVideoView {
-                    showLibrary = true
-                }
+        NavigationStack {
+
+            ZStack {
+
+                Color(
+                    red: 242.0 / 255.0,
+                    green: 242.0 / 255.0,
+                    blue: 242.0 / 255.0
+                )
                 .ignoresSafeArea()
+
+                if showLibrary {
+
+                    HomeView()
+
+                } else {
+
+                    ROADiVideoView {
+                        showLibrary = true
+                    }
+                    .ignoresSafeArea()
+                }
             }
+            .toolbar(.hidden, for: .navigationBar)
         }
     }
 }
@@ -52,17 +61,17 @@ struct ROADiVideoView: UIViewRepresentable {
             forResource: "ROADiAnimation",
             withExtension: "mp4"
         ) else {
+
             DispatchQueue.main.async {
                 context.coordinator.onFinished()
             }
+
             return view
         }
 
         let player = AVPlayer(url: url)
-
         let playerLayer = AVPlayerLayer(player: player)
 
-        // يحافظ على أبعاد الفيديو الطبيعية
         playerLayer.videoGravity = .resizeAspect
         playerLayer.backgroundColor = UIColor.clear.cgColor
 
@@ -89,13 +98,13 @@ struct ROADiVideoView: UIViewRepresentable {
         _ uiView: UIView,
         context: Context
     ) {
-        // يتم ضبط حجم الفيديو تلقائيًا
     }
 
     static func dismantleUIView(
         _ uiView: UIView,
         coordinator: Coordinator
     ) {
+
         coordinator.player?.pause()
 
         if let observer = coordinator.observer {
@@ -131,4 +140,5 @@ final class ROADiPlayerContainerView: UIView {
 #Preview {
     SplashView()
 }
+
 
