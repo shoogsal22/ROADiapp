@@ -1,4 +1,3 @@
-
 import SwiftUI
 
 struct HomeView: View {
@@ -105,11 +104,21 @@ struct HomeView: View {
                             }
                             .padding(.horizontal, 24)
 
-                            HStack(spacing: 12) {
+                            VStack(spacing: 12) {
 
-                                tile("Engine", "Check Engine")
-                                tile("Battery", "Charging System Issue")
-                                tile("General", "Master Warning")
+                                HStack(spacing: 12) {
+
+                                    tile("Engine", "Check Engine")
+                                    tile("Battery", "Charging System Issue")
+                                    tile("General", "Master Warning")
+                                }
+
+                                HStack(spacing: 12) {
+
+                                    tile("Airbag", "SRS-Airbag")
+                                    tile("Steering", "Electronic Power Steering Warning")
+                                    tile("ABS", "Anti-lock brake system ABS")
+                                }
                             }
                             .padding(.horizontal, 24)
                         }
